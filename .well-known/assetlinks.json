@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ascchub.mepcodefinder",
+      "sha256_cert_fingerprints": ["05:E6:93:0C:D0:11:66:43:47:FF:48:50:59:92:12:1E:06:75:B8:3E:2E:E1:A1:9D:99:2F:8D:5F:89:F0:AD:F9"]
+    }
+  }
+]
